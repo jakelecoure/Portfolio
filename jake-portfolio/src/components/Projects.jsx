@@ -24,7 +24,7 @@ const PROJECTS = [
     title: 'MATE ROV Competition',
     subtitle: 'Robotics · Team Project',
     description:
-      'Led the marketing display for a remotely operated underwater vehicle at MATE\'s national competition. Combined mechanical design, embedded systems, and team coordination to build a functional subsea robot.',
+      'Combined mechanical design, embedded systems, and team coordination to build a functional subsea robot.',
     tech: ['ROV Design', 'Team Leadership', 'CAD', 'Systems Integration'],
     icon: null,
     images: ['/projects/rov.webp'],
