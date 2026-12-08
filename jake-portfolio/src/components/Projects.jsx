@@ -37,6 +37,24 @@ const PROJECTS = [
       'Cross-functional team coordination',
     ],
   },
+  {
+    id: 4,
+    title: 'Project Timeline Estimator',
+    subtitle: 'Data Analysis · Project Planning',
+    description:
+      'Built an Excel-based estimator from historical data on thousands of past projects, used by the department to forecast how long a project should take based on its type. Cleaned and structured the dataset, then derived typical durations for each phase: engagement, design, tender, and construction.',
+    tech: ['Excel', 'Data Analysis', 'Data Cleaning', 'Project Planning'],
+    icon: null,
+    images: [],
+    github: null,
+    demo: null,
+    note: 'Internal tool',
+    highlights: [
+      'Built from thousands of historical projects',
+      'Phase-level estimates by project type',
+      'Used by the department for planning',
+    ],
+  },
 ]
 
 function TechChip({ label }) {
