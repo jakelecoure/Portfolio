@@ -10,12 +10,11 @@ const EXPERIENCE = [
     location: 'St. John\'s, NL',
     period: 'September 2026 – December 2026',
     bullets: [
-      '',
-      '',
-      '',
-      '',
-      '',
-      '',
+      'Created a project timeline estimator tool using an excel pivot table and data from thousands of projects',
+      'Created a master kmz file with locations and type of past projects',
+      'Participated in engineering meetings, providing updates and insight on projects',
+      'Conducted an analysis on communities around the island to see what municipalities could benefit from a Potable Water Dispensing Unit (PWDU) installation',
+      'Reviewed and updated provincial Fire Hall Program Guide',
     ],
   },
   {
