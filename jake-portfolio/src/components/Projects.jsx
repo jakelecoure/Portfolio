@@ -30,7 +30,6 @@ const PROJECTS = [
     images: ['/projects/rov.webp'],
     github: null,
     demo: null,
-    badge: '1st Place: Marketing Display',
     highlights: [
       'National 1st place in marketing',
       'Subsea robot systems integration',
