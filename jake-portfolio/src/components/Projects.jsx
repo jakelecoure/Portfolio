@@ -3,23 +3,6 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const PROJECTS = [
   {
-    id: 1,
-    title: 'LiDAR & Radar Drone Mount',
-    subtitle: 'CAD Design · Mechanical Engineering',
-    description:
-      'Designed and modelled a custom drone-mounted sensor bracket to securely integrate LiDAR and radar systems. Optimized geometry for weight reduction, structural stability, and vibration minimization during flight. Prototype fabricated via 3D printing with iterative testing.',
-    tech: ['AutoCAD', 'Onshape', '3D Printing', 'CAD', 'Prototyping'],
-    icon: null,
-    image: '/projects/drone-mount.png',
-    github: null,
-    demo: null,
-    highlights: [
-      'Weight-optimized geometry',
-      'Vibration-damping design',
-      'Iterative prototype testing',
-    ],
-  },
-  {
     id: 2,
     title: 'Smart Irrigation Control System',
     subtitle: 'Embedded Systems · Arduino',
