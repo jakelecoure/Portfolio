@@ -10,7 +10,7 @@ const PROJECTS = [
       'Designed and built an automated irrigation system using moisture and motion sensors to optimize water usage. Programmed control logic to trigger a servo-actuated valve system based on real-time environmental inputs. Features LCD user interface and audio alert system.',
     tech: ['Arduino', 'Python', 'Sensor Integration', 'Servo Control', 'LCD Interface'],
     icon: null,
-    image: '/projects/irrigation.svg',
+    images: ['/projects/irrigation.svg', '/projects/arduino.jpg'],
     github: 'https://github.com/jakelecoure/smart_irrigation_system',
     demo: null,
     highlights: [
@@ -27,7 +27,7 @@ const PROJECTS = [
       'Led the marketing display for a remotely operated underwater vehicle at MATE\'s national competition. Combined mechanical design, embedded systems, and team coordination to build a functional subsea robot.',
     tech: ['ROV Design', 'Team Leadership', 'CAD', 'Systems Integration'],
     icon: null,
-    image: '/projects/rov.webp',
+    images: ['/projects/rov.webp'],
     github: null,
     demo: null,
     badge: '1st Place: Marketing Display',
@@ -53,6 +53,8 @@ function TechChip({ label }) {
 }
 
 function ProjectCard({ project, index }) {
+  const images = project.images || []
+
   return (
     <div
       className={`
@@ -62,19 +64,22 @@ function ProjectCard({ project, index }) {
         reveal reveal-delay-${Math.min(index + 1, 5)}
       `}
     >
-      {/* Project image */}
-      {project.image && (
-        <div className="w-full h-48 overflow-hidden dark:bg-[#1a1a1a] bg-gray-100 flex items-center justify-center">
-          <img
-            src={project.image}
-            alt={project.title}
-            className="w-full h-full object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-          />
+      {/* Project images */}
+      {images.length > 0 && (
+        <div className="w-full h-48 overflow-hidden dark:bg-[#1a1a1a] bg-gray-100 flex items-center justify-center gap-2 p-2">
+          {images.map((src, i) => (
+            <img
+              key={src}
+              src={src}
+              alt={`${project.title} ${i + 1}`}
+              className="flex-1 min-w-0 h-full object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
+            />
+          ))}
         </div>
       )}
 
       {/* Top bar (shown only when no image) */}
-      {!project.image && <div className="h-[2px] w-full dark:bg-[#222] bg-gray-200" />}
+      {images.length === 0 && <div className="h-[2px] w-full dark:bg-[#222] bg-gray-200" />}
 
       {/* Header */}
       <div className="p-6 dark:bg-[#111] bg-gray-50">
