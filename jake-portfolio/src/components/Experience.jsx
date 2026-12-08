@@ -28,7 +28,7 @@ const EXPERIENCE = [
     detail: 'Co-op Program · Process Engineering · 2nd Year · Class of 2029',
     bullets: [
       'Co-op integrated program with real-world engineering placements each year',
-      'Focus on process systems, thermodynamics, fluid mechanics, and CAD design',
+      'Focus on process systems, thermodynamics, fluid mechanics, and CAD',
     ],
   },
 ]
