@@ -48,7 +48,7 @@ const EXTRA = [
     period: '2024 – Present',
     icon: null,
     bullets: [
-      '6× provincial record holder · 2× school record holder',
+      '7× provincial record holder · 3× school record holder',
       'Maintain 20+ hour training weeks alongside full academic schedule',
       'Demonstrates discipline, perseverance, and elite time management',
     ],
