@@ -44,7 +44,7 @@ const PROJECTS = [
       'Built an Excel-based estimator from historical data on thousands of past projects, used by the department to forecast how long a project should take based on its type. Cleaned and structured the dataset, then derived typical durations for each phase: engagement, design, tender, and construction.',
     tech: ['Excel', 'Data Analysis', 'Data Cleaning', 'Project Planning'],
     icon: null,
-    images: ['/projects/excel.png'],
+    images: ['/projects/tracker.png'],
     logo: true,
     github: null,
     demo: null,
