@@ -3,6 +3,58 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const PROJECTS = [
   {
+  id: 1,
+  title: 'Apple Juice Processing Plant Design',
+  subtitle: 'Process Design · Academic Project',
+  description:
+    'Developed a conceptual design for an apple juice processing plant, including a process flow diagram, mass and energy balances, and a cost analysis of equipment and operating expenses to assess profitability.',
+  tech: ['PFD', 'Mass & Energy Balances', 'Cost Analysis', 'Process Design'],
+  icon: null,
+  images: [],
+  github: null,
+  demo: null,
+  note: 'Academic project, Memorial University',
+  highlights: [
+    'Full process flow diagram',
+    'Mass and energy balances',
+    'Equipment and operating cost analysis',
+  ],
+},
+{
+  id: 5,
+  title: 'Water Treatment Plant Case Study',
+  subtitle: 'Infrastructure · Case Study',
+  description:
+    'Conducted a case study of a failed local water treatment plant project and presented findings and recommendations to department staff.',
+  tech: ['Case Study', 'Root Cause Analysis', 'Technical Presentation'],
+  icon: null,
+  images: [],
+  github: null,
+  demo: null,
+  note: 'Government work',
+  highlights: [
+    'Analyzed why the project failed',
+    'Presented recommendations to department staff',
+  ],
+},
+{
+  id: 6,
+  title: 'Project Mapping Database (KMZ)',
+  subtitle: 'Data Management · Mapping',
+  description:
+    'Built a master KMZ database mapping the location and type of past infrastructure projects, giving staff a visual reference to spot gaps in funding coverage.',
+  tech: ['KMZ', 'Geospatial Data', 'Data Management'],
+  icon: null,
+  images: [],
+  github: null,
+  demo: null,
+  note: 'Internal tool',
+  highlights: [
+    'Maps location and type of past projects',
+    'Helps staff spot funding coverage gaps',
+  ],
+},
+  {
     id: 2,
     title: 'Smart Irrigation Control System',
     subtitle: 'Embedded Systems · Arduino',
