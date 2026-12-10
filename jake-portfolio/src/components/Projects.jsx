@@ -76,17 +76,17 @@ const PROJECTS = [
     title: 'MATE ROV Competition',
     subtitle: 'Robotics · Team Project',
     description:
-      'Combined mechanical design, embedded systems, and team coordination to build a functional subsea robot.',
-    tech: ['ROV Design', 'Team Leadership', 'CAD', 'Systems Integration'],
+    "3D printed and assembled the manipulator claw for a competition ROV, wired a servo into the control system to actuate it, and troubleshot mechanical and electrical issues through testing ahead of MATE's national competition.",
+    tech: ['3D Printing', 'Servo Control', 'Electrical Integration', 'Troubleshooting'],
     icon: null,
     images: ['/projects/rov.webp'],
     github: null,
     demo: null,
     highlights: [
-      'National 1st place in marketing',
-      'Subsea robot systems integration',
-      'Cross-functional team coordination',
-    ],
+    'National 1st place in marketing',
+    '3D printed and assembled the manipulator claw',
+    'Servo integrated into ROV control system',
+  ],
   },
   {
     id: 4,
