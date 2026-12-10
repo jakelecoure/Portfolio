@@ -69,8 +69,7 @@ export default function About() {
               <p>
                 I'm a 3rd-year Process Engineering student at{' '}
                 Memorial University of Newfoundland,
-                currently on co-op with{' '}
-                GovNL in St. John's, NL.
+                and I've recently completed co-op terms at DOF Subsea and the Government of NL.
               </p>
               <p>
                 My work at the Department of Transportation and Infrastructure includes supporting infrastructure planning and project delivery through technical analysis, data management, and engineering review, giving me hands-on
