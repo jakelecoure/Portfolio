@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Send, Github, Linkedin, Mail, MapPin, Phone, CheckCircle, Loader } from 'lucide-react'
+import { Send, Github, Linkedin, Mail, MapPin, CheckCircle, Loader } from 'lucide-react'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const SOCIALS = [
@@ -180,7 +180,6 @@ export default function Contact() {
             {[
               { icon: <MapPin size={16} />, label: 'Location', value: "St. John's, NL, Canada", href: null },
               { icon: <Mail size={16} />,   label: 'Email',    value: 'jplecoure@mun.ca',       href: 'mailto:jplecoure@mun.ca' },
-              { icon: <Phone size={16} />,  label: 'Phone',    value: '(709) 424-1566',          href: 'tel:7094241566' },
             ].map((info) => (
               <div
                 key={info.label}
