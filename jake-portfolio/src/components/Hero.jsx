@@ -133,8 +133,8 @@ export default function Hero() {
           </button>
 
           <a
-            href="/resume.pdf"
-            download="Jake_LeCoure_Resume.pdf"
+            href="/Jake_LeCoure_Resume_2027.pdf"
+            download="Jake_LeCoure_Resume_2027.pdf"
             className="
               flex items-center gap-2 px-7 py-3.5 rounded-xl
               dark:border border dark:border-[#222] border border-gray-200
