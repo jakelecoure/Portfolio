@@ -1,12 +1,9 @@
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const SKILLS = {
-  'CAD & Engineering': ['AutoCAD', 'Onshape', 'DraftSight'],
-  'Programming & Tools': ['Python', 'Excel', 'Microsoft Office'],
-  'Soft Skills': [
-    'Team Collaboration', 'Adaptability', 'Reliability',
-    'Time Management', 'Communication',
-  ],
+  'CAD & Engineering': ['AutoCAD', 'Onshape', 'DraftSight', '3D Printing', 'Prototyping'],
+  'Programming & Tools': ['Python', 'MATLAB', 'Excel', 'Arduino', 'Microsoft Office'],
+  'Offshore & Operations': ['SIMOPS Planning', 'Deck Layouts', 'Closeout Reports', 'FAT Exposure'],
 }
 
 const CERTS = [
@@ -72,8 +69,8 @@ export default function About() {
                 and I've recently completed co-op terms at DOF Subsea and the Government of NL.
               </p>
               <p>
-                My work at the Department of Transportation and Infrastructure includes supporting infrastructure planning and project delivery through technical analysis, data management, and engineering review, giving me hands-on
-                exposure to real-world engineering projects that benefit the community.
+                At DOF, I've developed deck plans, and SIMOPS plans and went out on the Skandi Vinland for a choke changeout on a subsea christmas tree. During my time with the government I built data tools and analysis that gave staff 
+                clearer duration estimates and funding-gap visibility.
               </p>
               <p>
                 Outside the office, I'm a varsity swimmer and 7× provincial record holder, a pursuit that has shaped my discipline, resilience, and ability to perform under pressure.
