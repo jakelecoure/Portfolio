@@ -93,7 +93,7 @@ const PROJECTS = [
     title: 'Project Timeline Estimator',
     subtitle: 'Data Analysis · Project Planning',
     description:
-      'Built an Excel-based estimator from historical data on thousands of past projects, used by the department to forecast how long a project should take based on its type. Cleaned and structured the dataset, then derived typical durations for each phase: engagement, design, tender, and construction.',
+      'Built an Excel-based estimator from historical data on 2800+ past projects, used by the department to forecast how long a project should take based on its type. Cleaned and structured the dataset, then derived typical durations for each phase: engagement, design, tender, and construction.',
     tech: ['Excel', 'Data Analysis', 'Data Cleaning', 'Project Planning'],
     icon: null,
     images: ['/projects/tracker.png'],
