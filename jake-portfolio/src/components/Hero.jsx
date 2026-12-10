@@ -89,7 +89,9 @@ export default function Hero() {
             marginBottom: '2.5rem',
           }}
         >
-          3rd-year Co-op student at Memorial University of Newfoundland, recently completed co-op terms at DOF Subsea and the Government of NL.
+          3rd-year Process Engineering co-op student at Memorial University with offshore
+subsea experience at DOF Subsea and infrastructure experience with the
+Government of Newfoundland and Labrador.
         </p>
 
         {/* CTAs */}
