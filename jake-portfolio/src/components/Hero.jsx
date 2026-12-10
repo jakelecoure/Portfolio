@@ -89,8 +89,7 @@ export default function Hero() {
             marginBottom: '2.5rem',
           }}
         >
-          3rd-year Co-op student at Memorial University of Newfoundland, currently
-          gaining real-world experience at GovNL in the Department of Transportation and Infrastructure.
+          3rd-year Co-op student at Memorial University of Newfoundland, recently completed co-op terms at DOF Subsea and the Government of NL.
         </p>
 
         {/* CTAs */}
